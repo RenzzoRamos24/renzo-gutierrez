@@ -411,6 +411,9 @@ a.card{text-decoration:none;display:block}
     var(--band)}
 .tierra-in{position:relative;z-index:2;text-shadow:0 0 6px #071226,0 0 12px #071226}
 .tierra-in p{font-family:var(--mono);font-size:10.5px;line-height:1.9;color:#AEB9CF}
+/* enlace discreto del pie (política de privacidad) */
+.tierra-link{color:#7E8BA6;text-decoration:none;border-bottom:1px solid rgba(126,139,166,.35);transition:.2s}
+.tierra-link:hover{color:var(--dia-lt);border-bottom-color:var(--dia-lt)}
 .tierra-in .tierra-nombre{font-family:var(--dsp);font-size:1.35rem;font-weight:600;letter-spacing:-.03em;color:#fff;margin-bottom:6px}
 .planeta{position:absolute;z-index:1;left:50%;top:calc(100% - var(--d) * .14);
   width:var(--d);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
